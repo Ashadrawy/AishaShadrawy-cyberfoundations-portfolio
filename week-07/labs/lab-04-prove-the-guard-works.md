@@ -108,7 +108,7 @@ Your evidence pair should now prove:
 | Is the service listening? | yes |
 | Is Grid Beacon allowed? | yes |
 | Is Other Test Source denied? | yes |
-| Which rule produces the intended Allow? | Priority 300 |
+| Which rule produces the intended Allow? | Priority 300- allow-grid-beacon-8080 |
 
 ## Capture Evidence
 
